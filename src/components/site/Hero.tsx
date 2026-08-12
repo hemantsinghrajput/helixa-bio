@@ -28,7 +28,7 @@ export function Hero() {
       <div className="grid-lines pointer-events-none absolute inset-0 opacity-40" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-7xl gap-14 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-8">
-        <motion.div style={reduced ? undefined : { y: copyY, opacity: fade }}>
+        <motion.div style={reduced ? {} : { y: copyY, opacity: fade }}>
           <motion.p
             className="eyebrow"
             initial={{ opacity: 0, y: 10 }}
@@ -111,7 +111,7 @@ export function Hero() {
               alt="Luminous translucent DNA double helix"
               width={1408}
               height={1408}
-              style={reduced ? undefined : { y: imgY }}
+              style={reduced ? {} : { y: imgY }}
               className="absolute inset-0 size-full rounded-[2.5rem] object-cover opacity-60 mix-blend-screen"
             />
             <div className="absolute inset-0 rounded-[2.5rem] ring-1 ring-inset ring-border" />
