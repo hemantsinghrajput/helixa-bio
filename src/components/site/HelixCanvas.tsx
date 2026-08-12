@@ -104,8 +104,8 @@ export function HelixCanvas({ className }: { className?: string }) {
 
       // Rungs (base pairs)
       for (let i = 0; i <= RUNGS; i++) {
-        const a = strandA[i];
-        const b = strandB[i];
+        const a = strandA[i]!;
+        const b = strandB[i]!;
         const depth = (a.z + 1) / 2;
         ctx.beginPath();
         ctx.strokeStyle = i % 3 === 0 ? cyan : bio;

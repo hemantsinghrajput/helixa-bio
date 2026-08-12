@@ -14,9 +14,9 @@ export function Reveal({ children, delay = 0, y = 28, className }: RevealProps) 
 
   return (
     <motion.div
-      className={className}
-      initial={reduced ? undefined : { opacity: 0, y, filter: "blur(6px)" }}
-      whileInView={reduced ? undefined : { opacity: 1, y: 0, filter: "blur(0px)" }}
+      className={className ?? ""}
+      initial={reduced ? false : { opacity: 0, y, filter: "blur(6px)" }}
+      whileInView={reduced ? {} : { opacity: 1, y: 0, filter: "blur(0px)" }}
       viewport={{ once: true, margin: "-12% 0px" }}
       transition={{ duration: 0.85, delay, ease: [0.22, 1, 0.36, 1] }}
     >
@@ -42,8 +42,8 @@ export function RevealWords({ text, className, delay = 0 }: WordsProps) {
         <span key={`${word}-${i}`} className="inline-block overflow-hidden py-[0.06em] align-bottom">
           <motion.span
             className="inline-block"
-            initial={reduced ? undefined : { y: "110%" }}
-            whileInView={reduced ? undefined : { y: "0%" }}
+            initial={reduced ? false : { y: "110%" }}
+            whileInView={reduced ? {} : { y: "0%" }}
             viewport={{ once: true, margin: "-10% 0px" }}
             transition={{
               duration: 0.9,
