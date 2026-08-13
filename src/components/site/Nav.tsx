@@ -7,7 +7,9 @@ const links = [
   { label: "Technology", href: "#technology" },
   { label: "Capabilities", href: "#capabilities" },
   { label: "Impact", href: "#impact" },
+  { label: "Insights", href: "#insights" },
 ];
+
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);

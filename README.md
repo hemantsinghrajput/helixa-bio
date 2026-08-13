@@ -24,12 +24,15 @@ src/components/site/
   Nav.tsx                     sticky nav, scroll progress bar, mobile drawer
   Hero.tsx                    headline, CTAs, parallax visual, marquee ticker
   HelixCanvas.tsx             interactive canvas DNA helix
+  Partners.tsx                co-development trust strip
   Innovation.tsx              about / innovation, scroll-drawn timeline
   Technology.tsx              research tracks with animated tab highlight
   Capabilities.tsx            services grid
-  Impact.tsx                  statistics with in-view count-up
-  FinalCta.tsx                closing CTA + footer
+  Impact.tsx                  statistics with in-view count-up + animated fill rails
+  Insights.tsx                newsroom / blog grid with hover-zoom cards
+  FinalCta.tsx                closing CTA, briefing form, multi-column footer
   Reveal.tsx                  reusable scroll-reveal + per-word headline reveal
+
 src/styles.css                design system (tokens, utilities, keyframes)
 ```
 
