@@ -3,11 +3,12 @@ import { useInView, useReducedMotion } from "motion/react";
 import { Reveal, RevealWords } from "./Reveal";
 
 const stats = [
-  { value: 41, suffix: "", label: "Active therapeutic programs" },
-  { value: 9.2, suffix: "M", label: "Protein variants screened", decimals: 1 },
-  { value: 38, suffix: " hrs", label: "Median design-to-assay cycle" },
-  { value: 62, suffix: "%", label: "Reduction in preclinical spend" },
+  { value: 41, suffix: "", label: "Active therapeutic programs", fill: 0.68 },
+  { value: 9.2, suffix: "M", label: "Protein variants screened", decimals: 1, fill: 0.92 },
+  { value: 38, suffix: " hrs", label: "Median design-to-assay cycle", fill: 0.42 },
+  { value: 62, suffix: "%", label: "Reduction in preclinical spend", fill: 0.62 },
 ];
+
 
 function Counter({
   value,
