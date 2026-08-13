@@ -36,10 +36,12 @@ function Index() {
     <main className="relative min-h-screen">
       <Nav />
       <Hero />
+      <Partners />
       <Innovation />
       <Technology />
       <Capabilities />
       <Impact />
+      <Insights />
       <FinalCta />
     </main>
   );
